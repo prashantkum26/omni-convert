@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmniConvert</string>
+    <string name="app_description">Daily Life Utility App for Document Management and Conversion</string>
+    
+    <!-- Navigation -->
+    <string name="nav_scanner">Scanner Hub</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Scanner Hub -->
+    <string name="scanner_title">Document Scanner</string>
+    <string name="scanner_capture">Capture Document</string>
+    <string name="scanner_gallery">From Gallery</string>
+    <string name="scanner_processing">Processing...</string>
+    
+    <!-- Converter -->
+    <string name="converter_title">Conversion Suite</string>
+    <string name="convert_image_to_pdf">Image to PDF</string>
+    <string name="convert_text_to_pdf">Text to PDF</string>
+    <string name="convert_web_to_pdf">Web to PDF</string>
+    
+    <!-- Vault -->
+    <string name="vault_title">Secure Vault</string>
+    <string name="vault_authenticate">Authenticate to access vault</string>
+    <string name="vault_locked">Vault is locked</string>
+    <string name="vault_unlock">Unlock with biometric</string>
+    
+    <!-- History -->
+    <string name="history_title">File History</string>
+    <string name="history_recent">Recent Files</string>
+    <string name="history_search">Search files...</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="edit">Edit</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_required">Camera permission is required to scan documents</string>
+    <string name="permission_storage_required">Storage permission is required to save files</string>
+    
+    <!-- Error messages -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_camera">No camera available on this device</string>
+    <string name="error_file_not_found">File not found</string>
+    <string name="error_conversion_failed">Conversion failed</string>
+    <string name="text_extracted">Text Extracted</string>
+</resources>

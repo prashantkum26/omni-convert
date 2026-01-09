@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Dynamic Colors -->
+    <!-- These will be overridden by dynamic colors on Android 12+ -->
+    
+    <!-- Primary Colors -->
+    <color name="seed">@android:color/holo_blue_bright</color>
+    
+    <!-- Light Theme Colors -->
+    <color name="primary_light">#1976D2</color>
+    <color name="on_primary_light">#FFFFFF</color>
+    <color name="primary_container_light">#BBDEFB</color>
+    <color name="on_primary_container_light">#0D47A1</color>
+    
+    <color name="secondary_light">#37474F</color>
+    <color name="on_secondary_light">#FFFFFF</color>
+    <color name="secondary_container_light">#ECEFF1</color>
+    <color name="on_secondary_container_light">#263238</color>
+    
+    <color name="tertiary_light">#2E7D32</color>
+    <color name="on_tertiary_light">#FFFFFF</color>
+    <color name="tertiary_container_light">#C8E6C9</color>
+    <color name="on_tertiary_container_light">#1B5E20</color>
+    
+    <color name="error_light">#D32F2F</color>
+    <color name="on_error_light">#FFFFFF</color>
+    <color name="error_container_light">#FFCDD2</color>
+    <color name="on_error_container_light">#B71C1C</color>
+    
+    <color name="background_light">#FAFAFA</color>
+    <color name="on_background_light">#212121</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">#212121</color>
+    
+    <color name="surface_variant_light">#F5F5F5</color>
+    <color name="on_surface_variant_light">#424242</color>
+    <color name="outline_light">#9E9E9E</color>
+    <color name="outline_variant_light">#E0E0E0</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="primary_dark">#64B5F6</color>
+    <color name="on_primary_dark">#0D47A1</color>
+    <color name="primary_container_dark">#1565C0</color>
+    <color name="on_primary_container_dark">#E3F2FD</color>
+    
+    <color name="secondary_dark">#90A4AE</color>
+    <color name="on_secondary_dark">#263238</color>
+    <color name="secondary_container_dark">#455A64</color>
+    <color name="on_secondary_container_dark">#ECEFF1</color>
+    
+    <color name="tertiary_dark">#81C784</color>
+    <color name="on_tertiary_dark">#1B5E20</color>
+    <color name="tertiary_container_dark">#2E7D32</color>
+    <color name="on_tertiary_container_dark">#E8F5E8</color>
+    
+    <color name="error_dark">#EF5350</color>
+    <color name="on_error_dark">#B71C1C</color>
+    <color name="error_container_dark">#C62828</color>
+    <color name="on_error_container_dark">#FFEBEE</color>
+    
+    <color name="background_dark">#121212</color>
+    <color name="on_background_dark">#E0E0E0</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="on_surface_dark">#E0E0E0</color>
+    
+    <color name="surface_variant_dark">#2C2C2C</color>
+    <color name="on_surface_variant_dark">#B0B0B0</color>
+    <color name="outline_dark">#616161</color>
+    <color name="outline_variant_dark">#424242</color>
+    
+    <!-- Additional Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Scanner Colors -->
+    <color name="scanner_overlay">#80000000</color>
+    <color name="scanner_corners">#00E676</color>
+    <color name="scanner_guide">#FFFFFF</color>
+    
+    <!-- PDF Colors -->
+    <color name="pdf_background">#F5F5F5</color>
+    <color name="pdf_page">#FFFFFF</color>
+    <color name="pdf_shadow">#40000000</color>
+    
+    <!-- Vault Colors -->
+    <color name="vault_locked">#F44336</color>
+    <color name="vault_unlocked">#4CAF50</color>
+    
+    <!-- Status Colors -->
+    <color name="processing">#FF9800</color>
+    <color name="completed">#4CAF50</color>
+    <color name="failed">#F44336</color>
+</resources>

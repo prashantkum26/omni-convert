@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Allow backup of app data to Google Drive -->
+        <include domain="sharedpref" path="."/>
+        <include domain="database" path="."/>
+        <!-- Exclude sensitive files from backup -->
+        <exclude domain="sharedpref" path="secure_prefs.xml"/>
+        <exclude domain="file" path="vault/"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Allow transfer to new device -->
+        <include domain="sharedpref" path="."/>
+        <include domain="database" path="."/>
+        <!-- Exclude vault files from device transfer for security -->
+        <exclude domain="file" path="vault/"/>
+    </device-transfer>
+</data-extraction-rules>
